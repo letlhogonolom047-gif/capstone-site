@@ -179,9 +179,16 @@ footer {
     }
 
     .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.nav-link {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+}
+
 
     main {
         margin: 15px auto;
