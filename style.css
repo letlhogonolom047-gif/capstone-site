@@ -136,6 +136,14 @@ ul, ol {
     flex-direction: column;
     gap: 12px;
     max-width: 600px;
+
+    /* Form confirmation message */
+#formResponse {
+    color: #087f8c;
+    font-weight: bold;
+    margin-top: 10px;
+    min-height: 1.5em;
+}
 }
 
 .contact-form input,
