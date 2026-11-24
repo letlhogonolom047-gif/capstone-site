@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact - L.H Modisane Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar">
+
+            <span class="logo">L.H Modisane</span>
+
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+
+                <a href="projects.html" class="nav-link">Projects</a>
+
+                <a href="contact.html" class="nav-link active"
+                   aria-current="page">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section>
+            <h1>Contact Me</h1>
+
+            <p>
+                Thank you for visiting my portfolio.
+                Please use the form below to send me a message
+                or share your feedback.
+            </p>
+        </section>
+
+        <section>
+            <h2>Send Me a Message</h2>
+
+            <form id="contactForm" class="contact-form">
+
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    minlength="2"
+                    maxlength="60"
+                    placeholder="Enter your full name"
+                >
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="you@example.com"
+                >
+
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic" required>
+                    <option value="">Select a topic</option>
+                    <option value="General enquiry">General enquiry</option>
+                    <option value="Project idea">Project idea</option>
+                    <option value="Feedback">Feedback</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    minlength="10"
+                    placeholder="Write your message here"
+                ></textarea>
+
+                <button type="submit">Send Message</button>
+
+                <p id="formResponse" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 L.H Modisane. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
